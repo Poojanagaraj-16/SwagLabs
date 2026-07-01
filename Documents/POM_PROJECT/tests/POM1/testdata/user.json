@@ -1,0 +1,82 @@
+{
+    "standardUser": {
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "expected": "loginSuccess"
+    },
+    "lockedOutUser": {
+        "username": "locked_out_user",
+        "password": "secret_sauce",
+        "expected": "loginError"
+    },
+    "problemUser": {
+        "username": "problem_user",
+        "password": "secret_sauce",
+        "expected": "loginSuccess"
+    },
+    "performanceGlitchUser": {
+        "username": "performance_glitch_user",
+        "password": "secret_sauce",
+        "expected": "loginSuccess"
+    },
+    "errorUser": {
+        "username": "error_user",
+        "password": "secret_sauce",
+        "expected": "loginSuccess"
+    },
+    "visualUser": {
+        "username": "visual_user",
+        "password": "secret_sauce",
+        "expected": "loginSuccess"
+    },
+    "inventory": {
+        "url": "https://www.saucedemo.com/inventory.html",
+        "title": "Products",
+        "expectedProductCount": 6,
+        "sortOptions": {
+            "az": "az",
+            "za": "za",
+            "lohi": "lohi",
+            "hilo": "hilo"
+        },
+        "sortLabels": {
+            "az": "Name (A to Z)",
+            "za": "Name (Z to A)",
+            "lohi": "Price (low to high)",
+            "hilo": "Price (high to low)"
+        }
+    },
+    "products": {
+        "backpack": "Sauce Labs Backpack",
+        "bikeLight": "Sauce Labs Bike Light",
+        "boltTShirt": "Sauce Labs Bolt T-Shirt",
+        "fleeceJacket": "Sauce Labs Fleece Jacket",
+        "onesie": "Sauce Labs Onesie",
+        "redTShirt": "Test.allTheThings() T-Shirt (Red)"
+    },
+    "checkout": {
+        "url": {
+            "cart": "https://www.saucedemo.com/cart.html",
+            "stepOne": "https://www.saucedemo.com/checkout-step-one.html",
+            "stepTwo": "https://www.saucedemo.com/checkout-step-two.html",
+            "complete": "https://www.saucedemo.com/checkout-complete.html"
+        },
+        "customer": {
+            "firstName": "John",
+            "lastName": "Doe",
+            "postalCode": "12345"
+        },
+        "errorCustomer": {
+            "firstName": "",
+            "lastName": "",
+            "postalCode": ""
+        },
+        "expectedMessages": {
+            "completeHeader": "Thank you for your order!",
+            "completeText": "Your order has been dispatched, and will arrive just as fast as the pony can get there!",
+            "firstNameRequired": "Error: First Name is required",
+            "lastNameRequired": "Error: Last Name is required",
+            "postalCodeRequired": "Error: Postal Code is required"
+        }
+    }
+}
